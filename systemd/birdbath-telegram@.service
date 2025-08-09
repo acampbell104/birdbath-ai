@@ -1,0 +1,13 @@
+[Unit]
+Description=birdbath-ai Telegram bot (OpenAI-first)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/birdbath-ai
+ExecStart=%h/birdbath-ai/venv/bin/python %h/birdbath-ai/telegram_bot.py
+Restart=always
+User=%i
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

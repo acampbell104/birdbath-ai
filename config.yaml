@@ -1,0 +1,34 @@
+flask:
+  host: 0.0.0.0
+  port: 8000
+  secret: change-me
+
+camera:
+  pir_pin: 4
+  debounce_sec: 5
+  capture_dir: captures
+  use_picamera2: true
+
+training:
+  epochs: 3
+  retrain_every_days: 4
+
+telegram:
+  enabled: true
+  bot_token: "8244779098:AAEDsSduNePabjDTBiJNIPvnoNcaIIdSGms"
+  chat_id: "7608345214"
+  send_image_preview: true
+  rare_species: ["gang_gang_cockatoo", "glossy_black_cockatoo"]
+
+
+openai:
+  enabled: true
+  api_key: ""         # Leave empty; prefer env var OPENAI_API_KEY
+  model: "gpt-4o-mini"
+  prompt_context: "Identify bird common name. Location: Canberra (ACT), Australia."
+
+housekeeping:
+  retention_days: 10        # delete captures older than this
+  disk_alert_threshold: 85  # % used; send Telegram alert if >= threshold
+  run_hour: 3               # when to run daily cleanup (local time)
+  run_minute: 15

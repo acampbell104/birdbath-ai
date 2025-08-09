@@ -1,0 +1,13 @@
+[Unit]
+Description=birdbath-ai motion capture (picamera2, PIR-gated)
+After=network.target
+
+[Service]
+WorkingDirectory=%h/birdbath-ai
+ExecStart=%h/birdbath-ai/venv/bin/python %h/birdbath-ai/motion_capture_picamera2.py
+Restart=always
+User=%i
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

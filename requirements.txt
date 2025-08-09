@@ -1,0 +1,10 @@
+Flask
+torch
+torchvision
+Pillow
+RPi.GPIO
+pyyaml
+python-telegram-bot==13.*
+openai
+picamera2 ; platform_system == "Linux"
+requests

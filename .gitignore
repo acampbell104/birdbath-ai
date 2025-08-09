@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+captures/
+models/model.pth
+models/classes.json
+logs/

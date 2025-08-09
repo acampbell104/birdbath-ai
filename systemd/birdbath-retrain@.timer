@@ -1,0 +1,10 @@
+[Unit]
+Description=Run birdbath-ai retrain every 4 days
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=4d
+Persistent=true
+
+[Install]
+WantedBy=timers.target

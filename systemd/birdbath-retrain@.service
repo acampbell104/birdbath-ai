@@ -1,0 +1,8 @@
+[Unit]
+Description=birdbath-ai retrain
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/birdbath-ai
+ExecStart=%h/birdbath-ai/venv/bin/python %h/birdbath-ai/retrain.py
+User=%i
